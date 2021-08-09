@@ -38,3 +38,14 @@ https://ja.reactjs.org/docs/optimizing-performance.html#examples
 学習前所感：
 VueでいうとWatch的なもの？
 
+***
+
+### 後で学習する
+
+* push()とconcat()の違い
+
+なんで？学習しようかとおもったのか・・
+
+▼下記補足を見たため・・
+> push() メソッドの方に慣れているかもしれませんが、それと違って concat() は元の配列をミューテートしないため、こちらを利用します。
+
