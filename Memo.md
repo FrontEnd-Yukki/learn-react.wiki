@@ -20,4 +20,13 @@ return の後にセミコロンを挿入するのを防ぐため
 
 React では、イベントを表す props には on[Event] という名前、イベントを処理するメソッドには handle[Event] という名前を付けるのが慣習になっているらしい・・
 
+### 後で学習する
+
+shouldComponentUpdate()について
+
+▼パフォーマンス最適化
+https://ja.reactjs.org/docs/optimizing-performance.html#examples
+
+学習前所感：
+* VueでいうとWatch的なもの？
 
