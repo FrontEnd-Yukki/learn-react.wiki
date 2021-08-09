@@ -49,3 +49,4 @@ VueでいうとWatch的なもの？
 ▼下記補足を見たため・・
 > push() メソッドの方に慣れているかもしれませんが、それと違って concat() は元の配列をミューテートしないため、こちらを利用します。
 
+https://ja.reactjs.org/tutorial/tutorial.html#adding-time-travel
