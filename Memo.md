@@ -30,5 +30,5 @@ shouldComponentUpdate()について
 https://ja.reactjs.org/docs/optimizing-performance.html#examples
 
 学習前所感：
-* VueでいうとWatch的なもの？
+VueでいうとWatch的なもの？
 
